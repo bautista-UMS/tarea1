@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conversor de Bases</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/script.js"></script>
+</head>
+<body>
+
+<div class="principal">
+
+    <div class="titulo">
+        CONVERSOR DE BASES
+    </div>
+
+    <div class="medio">
+
+        <div class="menu">
+
+            <h2>MENU</h2>
+
+            <a href="../index.html">Inicio</a><br><br>
+
+            <a href="../pags/pag1.html">HTML</a><br><br>
+
+            <a href="../pags/pag2.html">CSS</a><br><br>
+
+            <a href="../pags/pag3.html">Formulario</a><br><br>
+
+            <a href="../pags/pag4.html">Conversor</a><br><br>
+
+            <a href="../pags/ejm.html">Clima</a>
+
+        </div>
+
+        <div class="contenido">
+
+            <h1>CONVERSOR DE BASES</h1>
+
+            <table>
+
+                <tr>
+                    <td>Base Origen:</td>
+                    <td>
+                        <input type="number" id="bo" min="2" max="36">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Número:</td>
+                    <td>
+                        <input type="text" id="num">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Base Destino:</td>
+                    <td>
+                        <input type="number" id="bd" min="2" max="36">
+                    </td>
+                </tr>
+
+            </table>
+
+            <br>
+
+            <button onclick="convertir()">
+                CALCULAR
+            </button>
+
+            <br><br>
+
+            <h2 id="resultado"></h2>
+
+            <br>
+
+            <button onclick="history.back()">
+                Volver
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="pie">
+        Diseñado por: Jose Maria Bautista Mollinedo
+    </div>
+
+</div>
+
+</body>
+</html>
